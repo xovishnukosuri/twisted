@@ -10,6 +10,7 @@ Future Plans::
 
 Maintainer: James Y Knight
 """
+
 from __future__ import annotations
 
 from zope.interface import implementer
@@ -47,7 +48,7 @@ class StandardIO:
         reactor: IReactorFDSet | None = None,
     ):
         if reactor is None:
-            from twisted.internet import reactor  # type:ignore[assignment]
+            from twisted.internet import reactor  # type: ignore[assignment]
         self.protocol: IProtocol = proto
 
         self._writer = process.ProcessWriter(reactor, self, "write", stdout)
@@ -105,7 +106,7 @@ class StandardIO:
         _writer = self._writer
         protocol = self.protocol
         self._reader = self._writer = None
-        self.protocol = None  # type:ignore[assignment]
+        self.protocol = None  # type: ignore[assignment]
 
         if _writer is not None and not _writer.disconnected:
             _writer.connectionLost(reason)

@@ -2953,6 +2953,6 @@ class EndToEndTests(unittest.TestCase):
             client.close()
             return result
 
-        (httpVersion, content) = await deferToThread(run_http2_query)
+        httpVersion, content = await deferToThread(run_http2_query)
         self.assertEqual(httpVersion, "HTTP/2")
         self.assertEqual(content, b"hello world")

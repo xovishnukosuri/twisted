@@ -16,9 +16,7 @@ from twisted.pair import raw
 
 class UDPHeader:
     def __init__(self, data):
-        (self.source, self.dest, self.len, self.check) = struct.unpack(
-            "!HHHH", data[:8]
-        )
+        self.source, self.dest, self.len, self.check = struct.unpack("!HHHH", data[:8])
 
 
 @implementer(raw.IRawDatagramProtocol)

@@ -6,7 +6,6 @@
 Provide L{ICredentialsChecker} implementations to be used in Conch protocols.
 """
 
-
 import binascii
 import errno
 import sys

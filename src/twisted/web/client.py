@@ -842,7 +842,7 @@ class HTTPConnectionPool:
         factory = self._factory(quiescentCallback, repr(endpoint))
         result: Deferred[HTTP11ClientProtocol] = endpoint.connect(
             factory
-        )  # type:ignore[assignment]
+        )  # type: ignore[assignment]
         return result
 
     def _removeConnection(self, key, connection):
@@ -1321,7 +1321,7 @@ class _FakeStdlibRequest(_RequestBase):
 class _FakeUrllibResponseInfo(_InfoType):
     response: IResponse
 
-    def get_all(self, name: str, default: bytes) -> list[str]:  # type:ignore[override]
+    def get_all(self, name: str, default: bytes) -> list[str]:  # type: ignore[override]
         headers = self.response.headers.getRawHeaders(networkString(name), default)
         h = [nativeString(x) for x in headers]
         return h

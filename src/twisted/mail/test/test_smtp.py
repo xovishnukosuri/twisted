@@ -5,7 +5,6 @@
 Test cases for twisted.mail.smtp module.
 """
 
-
 import base64
 import inspect
 import re

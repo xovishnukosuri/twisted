@@ -31,7 +31,6 @@ this is not currently possible.
 @see: L{IReactorPluggableResolver<twisted.internet.interfaces.IReactorPluggableResolver>}
 """
 
-
 import sys
 
 del sys.modules["twisted.internet.reactor"]

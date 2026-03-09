@@ -22,7 +22,6 @@ Stanzas.
 @type Reset: Basic object.
 """
 
-
 from binascii import hexlify
 from hashlib import sha1
 from sys import intern

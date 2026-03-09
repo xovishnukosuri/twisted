@@ -10,7 +10,6 @@ Plugin system for Twisted.
 @author: Glyph Lefkowitz
 """
 
-
 import os
 import pickle
 import sys

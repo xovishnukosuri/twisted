@@ -5,6 +5,7 @@
 """
 Support for starting, monitoring, and restarting child process.
 """
+
 from __future__ import annotations
 
 from typing import Any, Dict, List, Optional
@@ -206,7 +207,7 @@ class ProcessMonitor(service.Service):
 
     def __init__(
         self,
-        reactor: IReactorProcess = _reactor,  # type:ignore
+        reactor: IReactorProcess = _reactor,  # type: ignore
     ) -> None:
         self._reactor = reactor
         self._clock = IReactorTime(reactor)

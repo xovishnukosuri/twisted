@@ -5,7 +5,6 @@
 Tests for implementations of L{IReactorCore}.
 """
 
-
 import signal
 import time
 from types import FrameType

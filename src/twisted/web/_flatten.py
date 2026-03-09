@@ -6,6 +6,7 @@
 Context-free flattener/serializer for rendering Python objects, possibly
 complex or arbitrarily nested, as strings.
 """
+
 from __future__ import annotations
 
 from collections.abc import Coroutine, Generator, Mapping, Sequence
@@ -95,7 +96,7 @@ def attributeEscapingDoneOutside(data: bytes | str) -> bytes:
 
 
 def writeWithAttributeEscaping(
-    write: Callable[[bytes], object]
+    write: Callable[[bytes], object],
 ) -> Callable[[bytes], None]:
     """
     Decorate a C{write} callable so that all output written is properly quoted

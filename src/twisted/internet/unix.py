@@ -10,7 +10,6 @@ End users shouldn't use this module directly - use the reactor APIs instead.
 Maintainer: Itamar Shtull-Trauring
 """
 
-
 import os
 import socket
 import stat

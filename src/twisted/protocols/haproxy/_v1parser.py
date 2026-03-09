@@ -6,6 +6,7 @@
 """
 IProxyParser implementation for version one of the PROXY protocol.
 """
+
 from typing import Tuple, Union
 
 from zope.interface import implementer

@@ -7,7 +7,6 @@
 HTML pretty-printing for Python source code.
 """
 
-
 __version__ = "$Revision: 1.8 $"[11:-2]
 
 import os

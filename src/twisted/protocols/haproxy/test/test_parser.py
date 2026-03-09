@@ -4,6 +4,7 @@
 """
 Tests for L{twisted.protocols.haproxy._parser}.
 """
+
 from typing import Type, Union
 
 from twisted.internet.endpoints import (

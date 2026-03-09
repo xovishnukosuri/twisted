@@ -6,7 +6,6 @@
 asyncio-based reactor implementation.
 """
 
-
 import errno
 import sys
 from asyncio import AbstractEventLoop, get_running_loop, new_event_loop, set_event_loop

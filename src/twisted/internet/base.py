@@ -6,7 +6,6 @@
 Very basic functionality for a Reactor implementation.
 """
 
-
 import builtins
 import socket  # needed only for sync-dns
 import warnings

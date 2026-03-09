@@ -6,7 +6,6 @@
 Various helpers for tests for connection-oriented transports.
 """
 
-
 import socket
 from gc import collect
 from typing import Optional

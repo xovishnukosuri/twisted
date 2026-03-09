@@ -9,7 +9,6 @@ Parsing for the moduli file, which contains Diffie-Hellman prime groups.
 Maintainer: Paul Swartz
 """
 
-
 from typing import Dict, List, Tuple
 
 

@@ -7,7 +7,6 @@
 The point of integration of application and authentication.
 """
 
-
 from typing import Callable, Dict, Iterable, List, Tuple, Type, Union
 
 from zope.interface import Interface, providedBy

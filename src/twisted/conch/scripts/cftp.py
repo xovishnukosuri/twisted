@@ -5,6 +5,7 @@
 """
 Implementation module for the I{cftp} command.
 """
+
 import fcntl
 import fnmatch
 import getpass

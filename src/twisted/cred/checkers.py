@@ -8,7 +8,6 @@ Basic credential checkers
 @var ANONYMOUS: An empty tuple used to represent the anonymous avatar ID.
 """
 
-
 import os
 from typing import Any, Dict, Optional, Tuple, Union
 

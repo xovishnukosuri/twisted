@@ -5,6 +5,7 @@
 """
 Assorted functionality which is commonly useful when writing unit tests.
 """
+
 from __future__ import annotations
 
 import typing
@@ -116,7 +117,7 @@ class AccumulatingProtocol(protocol.Protocol):
     def connectionMade(self) -> None:
         self.made = 1
         factory: _ProtocolConnectionMadeHaver | None = (
-            self.factory  # type:ignore[assignment]
+            self.factory  # type: ignore[assignment]
         )
         if factory is not None and factory.protocolConnectionMade is not None:
             d = factory.protocolConnectionMade
@@ -1048,12 +1049,10 @@ class EventLoggingObserver(Sequence[LogEvent]):
         return len(self._events)
 
     @overload
-    def __getitem__(self, index: int) -> LogEvent:
-        ...
+    def __getitem__(self, index: int) -> LogEvent: ...
 
     @overload
-    def __getitem__(self, index: slice) -> Sequence[LogEvent]:
-        ...
+    def __getitem__(self, index: slice) -> Sequence[LogEvent]: ...
 
     def __getitem__(self, index: int | slice) -> LogEvent | Sequence[LogEvent]:
         return self._events[index]

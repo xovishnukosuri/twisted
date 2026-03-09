@@ -8,7 +8,6 @@ Resource limiting policies.
 @seealso: See also L{twisted.protocols.htb} for rate limiting.
 """
 
-
 # system imports
 import sys
 from typing import Callable, Optional, Type
@@ -125,7 +124,7 @@ class WrappingFactory(ClientFactory[WP]):
     Wraps a factory and its protocols, and keeps track of them.
     """
 
-    protocol: Callable[..., WP] = ProtocolWrapper  # type:ignore[assignment]
+    protocol: Callable[..., WP] = ProtocolWrapper  # type: ignore[assignment]
 
     def __init__(self, wrappedFactory):
         self.wrappedFactory = wrappedFactory

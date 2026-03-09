@@ -5,7 +5,6 @@
 Tests for implementations of L{ITLSTransport}.
 """
 
-
 from typing import Optional, Sequence, Type
 
 from zope.interface import Interface, implementer

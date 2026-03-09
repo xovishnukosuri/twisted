@@ -5,6 +5,7 @@
 """
 Parser for 'haproxy:' string endpoint.
 """
+
 from typing import Mapping, Tuple
 
 from zope.interface import implementer

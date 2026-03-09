@@ -5,7 +5,6 @@
 Test cases for L{twisted.protocols.basic}.
 """
 
-
 import struct
 import sys
 from io import BytesIO

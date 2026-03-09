@@ -7,6 +7,7 @@
 """
 Defines classes that handle the results of tests.
 """
+
 from __future__ import annotations
 
 import os

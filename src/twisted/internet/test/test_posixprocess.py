@@ -5,7 +5,6 @@
 Tests for POSIX-based L{IReactorProcess} implementations.
 """
 
-
 import errno
 import os
 import sys

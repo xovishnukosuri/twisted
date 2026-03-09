@@ -4,6 +4,7 @@
 """
 Tests for L{twisted.python.log}.
 """
+
 from __future__ import annotations
 
 import calendar
@@ -326,8 +327,7 @@ class _LogPublisherTestCaseMixinBase(Protocol):
 
     def assertIsInstance(
         self, instance: object, classOrTuple: type, message: str
-    ) -> None:
-        ...
+    ) -> None: ...
 
 
 class LogPublisherTestCaseMixin:

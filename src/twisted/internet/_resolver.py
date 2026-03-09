@@ -8,7 +8,6 @@ IPv6-aware hostname resolution.
 @see: L{IHostnameResolver}
 """
 
-
 from socket import (
     AF_INET,
     AF_INET6,
@@ -254,13 +253,15 @@ class SimpleResolverComplexifier:
                 )
             )
             .addErrback(
-                lambda error: None
-                if error.check(DNSLookupError)
-                else self._log.failure(
-                    "while looking up {name} with {resolver}",
-                    error,
-                    name=hostName,
-                    resolver=self._simpleResolver,
+                lambda error: (
+                    None
+                    if error.check(DNSLookupError)
+                    else self._log.failure(
+                        "while looking up {name} with {resolver}",
+                        error,
+                        name=hostName,
+                        resolver=self._simpleResolver,
+                    )
                 )
             )
             .addCallback(lambda nothing: resolutionReceiver.resolutionComplete())

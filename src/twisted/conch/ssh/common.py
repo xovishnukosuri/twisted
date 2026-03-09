@@ -5,6 +5,7 @@
 """
 Common functions for the SSH classes.
 """
+
 from __future__ import annotations
 
 import struct
@@ -51,13 +52,11 @@ def MP(number: int) -> bytes:
 
 
 @overload
-def getMP(data: bytes) -> tuple[int, bytes]:
-    ...
+def getMP(data: bytes) -> tuple[int, bytes]: ...
 
 
 @overload
-def getMP(data: bytes, count: int) -> Sequence[int | bytes]:
-    ...
+def getMP(data: bytes, count: int) -> Sequence[int | bytes]: ...
 
 
 def getMP(data: bytes, count: int = 1) -> Sequence[int | bytes]:

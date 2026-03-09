@@ -8,6 +8,7 @@ DNS protocol implementation.
 Future Plans:
     - Get rid of some toplevels, maybe.
 """
+
 from __future__ import annotations
 
 # System imports
@@ -402,13 +403,11 @@ def _str2time(s: str) -> int:
 
 
 @overload
-def str2time(s: Union[str, bytes, int]) -> int:
-    ...
+def str2time(s: Union[str, bytes, int]) -> int: ...
 
 
 @overload
-def str2time(s: None) -> None:
-    ...
+def str2time(s: None) -> None: ...
 
 
 def str2time(s: Union[str, bytes, int, None]) -> Union[int, None]:
@@ -2134,7 +2133,7 @@ class Record_SSHFP(tputil.FancyEqMixin, tputil.FancyStrMixin):
 
     def decode(self, strio, length=None):
         r = struct.unpack("!BB", readPrecisely(strio, 2))
-        (self.algorithm, self.fingerprintType) = r
+        self.algorithm, self.fingerprintType = r
         self.fingerprint = readPrecisely(strio, length - 2)
 
     def __hash__(self):

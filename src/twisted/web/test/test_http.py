@@ -2431,15 +2431,12 @@ GET /?key=value&multiple=two+words&multiple=more%20words&empty= HTTP/1.0
         from the C{content} attribute.
         """
         query = "key=value&multiple=two+words&multiple=more%20words&empty="
-        httpRequest = networkString(
-            """\
+        httpRequest = networkString("""\
 POST / HTTP/1.0
 Content-Length: %d
 Content-Type: application/x-www-form-urlencoded
 
-%s"""
-            % (len(query), query)
-        )
+%s""" % (len(query), query))
 
         method = []
         args = []
@@ -3918,7 +3915,7 @@ class RequestTests(unittest.TestCase, ResponseTestMixin):
         factory = http.HTTPFactory()
         factory.timeOut = None
         factory._logDateTime = "sometime"
-        factory._logDateTimeCall = True  # type:ignore
+        factory._logDateTimeCall = True  # type: ignore
 
         # Here we are asserting a few legacy / compatibility features of the
         # writable logFile attribute, which used to be effectively an
@@ -3937,7 +3934,7 @@ class RequestTests(unittest.TestCase, ResponseTestMixin):
         # If we set it to a byte stream (BytesIO, BufferedWriter) then we will
         # get back a TextIOWrapper, wrapping our BytesIO.
         logFile = factory.logFile = BytesIO()
-        getBackLogFile: TextIOWrapper = factory.logFile  # type:ignore[assignment]
+        getBackLogFile: TextIOWrapper = factory.logFile  # type: ignore[assignment]
 
         # mypy somewhat reasonably thinks that factory.logFile is a BytesIO
         # now, even though the property's signature is such that it isn't.

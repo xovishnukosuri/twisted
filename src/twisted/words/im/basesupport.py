@@ -7,6 +7,7 @@
 
 You will find these useful if you're adding a new protocol to IM.
 """
+
 from typing import Type
 
 from twisted.internet import error

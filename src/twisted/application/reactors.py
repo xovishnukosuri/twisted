@@ -6,6 +6,7 @@
 Plugin-based system for enumerating available reactors and installing one of
 them.
 """
+
 from typing import Iterable, cast
 
 from zope.interface import Attribute, Interface, implementer
@@ -20,17 +21,13 @@ class IReactorInstaller(Interface):
     Definition of a reactor which can probably be installed.
     """
 
-    shortName = Attribute(
-        """
+    shortName = Attribute("""
     A brief string giving the user-facing name of this reactor.
-    """
-    )
+    """)
 
-    description = Attribute(
-        """
+    description = Attribute("""
     A longer string giving a user-facing description of this reactor.
-    """
-    )
+    """)
 
     def install() -> None:
         """

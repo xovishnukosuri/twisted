@@ -7,7 +7,6 @@ Top level thread pool interface, used to implement
 L{twisted.python.threadpool}.
 """
 
-
 from queue import Queue
 from threading import Lock, Thread, local as LocalStorage
 from typing import Callable, Optional, Protocol
@@ -19,8 +18,7 @@ from ._threadworker import LockWorker, ThreadWorker
 
 
 class _ThreadFactory(Protocol):
-    def __call__(self, *, target: Callable[..., object]) -> Thread:
-        ...
+    def __call__(self, *, target: Callable[..., object]) -> Thread: ...
 
 
 def pool(

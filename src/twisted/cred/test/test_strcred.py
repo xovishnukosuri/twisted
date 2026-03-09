@@ -5,7 +5,6 @@
 L{twisted.cred.strcred}.
 """
 
-
 import os
 from io import StringIO
 from typing import Sequence, Type

@@ -6,7 +6,6 @@
 Scheduling utility methods and classes.
 """
 
-
 import sys
 import time
 import warnings

@@ -8,7 +8,6 @@ Things likely to be used by writers of unit tests.
 Maintainer: Jonathan Lange
 """
 
-
 import inspect
 import os
 import sys
@@ -100,7 +99,7 @@ class Todo:
 def makeTodo(
     value: Union[
         str, Tuple[Union[Type[BaseException], Iterable[Type[BaseException]]], str]
-    ]
+    ],
 ) -> Todo:
     """
     Return a L{Todo} object built from C{value}.
@@ -545,8 +544,8 @@ class _Assertions(pyunit.TestCase):
             )
         return first
 
-    assertNotAlmostEquals = assertNotAlmostEqual  # type:ignore[assignment]
-    failIfAlmostEqual = assertNotAlmostEqual  # type:ignore[assignment]
+    assertNotAlmostEquals = assertNotAlmostEqual  # type: ignore[assignment]
+    failIfAlmostEqual = assertNotAlmostEqual  # type: ignore[assignment]
     failIfAlmostEquals = assertNotAlmostEqual
 
     def assertAlmostEqual(self, first, second, places=7, msg=None, delta=None):
@@ -567,8 +566,8 @@ class _Assertions(pyunit.TestCase):
             )
         return first
 
-    assertAlmostEquals = assertAlmostEqual  # type:ignore[assignment]
-    failUnlessAlmostEqual = assertAlmostEqual  # type:ignore[assignment]
+    assertAlmostEquals = assertAlmostEqual  # type: ignore[assignment]
+    failUnlessAlmostEqual = assertAlmostEqual  # type: ignore[assignment]
 
     def assertApproximates(self, first, second, tolerance, msg=None):
         """
@@ -1050,7 +1049,7 @@ class SynchronousTestCase(_Assertions):
         else:
             result = new_result
         result.startTest(self)
-        (doSkip, skipReason) = self.getSkip()
+        doSkip, skipReason = self.getSkip()
         if doSkip:  # don't run test methods that are marked as .skip
             result.addSkip(self, skipReason)
             result.stopTest(self)

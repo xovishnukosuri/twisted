@@ -5,7 +5,6 @@
 Tests for L{twisted.conch.checkers}.
 """
 
-
 import os
 from base64 import encodebytes
 from collections import namedtuple
@@ -647,12 +646,10 @@ class AuthorizedKeyFileReaderTests(TestCase):
         L{checkers.readAuthorizedKeyFile} ignores leading whitespace in
         lines, as well as empty lines
         """
-        fileobj = BytesIO(
-            b"""
+        fileobj = BytesIO(b"""
                            # ignore
                            not ignored
-                           """
-        )
+                           """)
         result = checkers.readAuthorizedKeyFile(fileobj, parseKey=lambda x: x)
         self.assertEqual([b"not ignored"], list(result))
 

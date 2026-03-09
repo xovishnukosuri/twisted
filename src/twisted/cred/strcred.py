@@ -14,7 +14,6 @@ Examples:
  - unix
 """
 
-
 import sys
 from typing import Optional, Sequence, Type
 

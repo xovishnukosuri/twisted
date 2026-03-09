@@ -4,6 +4,7 @@
 """
 Test cases for the L{twisted.python.failure} module.
 """
+
 from __future__ import annotations
 
 import linecache
@@ -620,7 +621,6 @@ class BrokenExceptionMetaclass(type):
 
 
 class BrokenExceptionType(Exception, metaclass=BrokenExceptionMetaclass):
-
     """
     The aforementioned exception type which cannot be presented as a string via
     L{str}.

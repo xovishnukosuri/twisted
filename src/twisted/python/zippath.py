@@ -7,6 +7,7 @@ This module contains implementations of L{IFilePath} for zip files.
 
 See the constructor of L{ZipArchive} for use.
 """
+
 from __future__ import annotations
 
 import errno
@@ -123,8 +124,7 @@ class ZipPath(Generic[_ZipStr, _ArchiveStr], AbstractFilePath[_ZipStr]):
 
         def parents(
             self,
-        ) -> Iterable[ZipPath[_ZipStr, _ArchiveStr] | ZipArchive[_ZipStr]]:
-            ...
+        ) -> Iterable[ZipPath[_ZipStr, _ArchiveStr] | ZipArchive[_ZipStr]]: ...
 
     def child(self, path: OtherAnyStr) -> ZipPath[OtherAnyStr, _ArchiveStr]:
         """
@@ -197,7 +197,7 @@ class ZipPath(Generic[_ZipStr, _ArchiveStr], AbstractFilePath[_ZipStr]):
         # less meaningful here.
         return self.parent().path
 
-    def open(self, mode: Literal["r", "w"] = "r") -> IO[bytes]:  # type:ignore[override]
+    def open(self, mode: Literal["r", "w"] = "r") -> IO[bytes]:  # type: ignore[override]
         # TODO: liskov substitutability is broken here because the stdlib
         # zipfile does not support appending to files within archives, only to
         # archives themselves; we could fix this by emulating append mode.

@@ -7,7 +7,6 @@ Generic positioning base classes.
 @since: 14.0
 """
 
-
 from functools import partial
 from operator import attrgetter
 from typing import ClassVar, Sequence

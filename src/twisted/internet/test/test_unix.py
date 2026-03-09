@@ -5,7 +5,6 @@
 Tests for implementations of L{IReactorUNIX}.
 """
 
-
 from hashlib import md5
 from os import close, fstat, stat, unlink, urandom
 from pprint import pformat

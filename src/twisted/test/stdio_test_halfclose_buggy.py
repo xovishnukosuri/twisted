@@ -8,7 +8,6 @@ L{twisted.test.test_stdio.StandardInputOutputTests.test_readConnectionLost} to
 test that IHalfCloseableProtocol.readConnectionLost works for stdio transports.
 """
 
-
 import sys
 
 from zope.interface import implementer
@@ -59,7 +58,7 @@ if __name__ == "__main__":  # pragma: no branch
     reflect.namedAny(sys.argv[1]).install()
     log.startLogging(open(sys.argv[2], "w"))
     reactor: IReactorCore
-    from twisted.internet import reactor  # type:ignore[assignment]
+    from twisted.internet import reactor  # type: ignore[assignment]
 
     halfCloseProtocol = HalfCloseProtocol()
     stdio.StandardIO(halfCloseProtocol)

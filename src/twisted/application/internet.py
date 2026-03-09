@@ -37,7 +37,6 @@ C{TCPServer(8080, server.Site(r))}.  See the documentation for the
 reactor.listen/connect* methods for more information.
 """
 
-
 from typing import List
 
 from twisted.application import service
