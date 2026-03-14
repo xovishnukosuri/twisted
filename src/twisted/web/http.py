@@ -549,7 +549,7 @@ def parseContentRange(header):
     """
     kind, other = header.strip().split()
     if kind.lower() != "bytes":
-        raise ValueError("a range of type %r is not supported")
+        raise ValueError("a range of type %r is not supported" % (kind,))
     startend, realLength = other.split("/")
     start, end = map(int, startend.split("-"))
     if realLength == "*":

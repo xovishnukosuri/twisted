@@ -1,0 +1,1 @@
+Fixed a bug in L{twisted.web.http.parseContentRange} where the error message for an unsupported range type did not include the actual type value, always showing the literal string ``%r`` instead.
